@@ -1,0 +1,2 @@
+Setup GIT in local machine and setup on github.com and create repo as describe in /pathnex
+Practice Linux Commands
