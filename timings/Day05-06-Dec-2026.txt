@@ -1,0 +1,3 @@
+File created on EC2 using wsl.
+This is my first time i interact with linux in my whole life.
+It looks amazing and Neeraj Bhai's notes are helping well.
