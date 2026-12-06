@@ -1,0 +1,8 @@
+my AWS account was blocked I upload requried documents what they need and today I got my account activated.
+And I start creating instance and try to use  EC2 Instance Connect and use commands which i learn on linux day 1 and 2.
+
+I'm using WSL to connect to ec2 but got some error - AWS cannot establish an SSH connection to your EC2 instance. 
+I take help from chatgpt as Neeraj sir said to use gpt to solve problems so there was missing Inbound rules. Created that:  SSH TCP 22 Your public IP (/32)
+Then it gave another error becuase i was using WSL so create another inbound rule as GPT suggest for source (My IP) But there was another file permission issue also so I change permission using chmod 777 to 400 and move ssh directory inside wsl then I got connected using commands : ssh -i my-ec2-key.pem ec2-user@My-Public-IP
+cp /mnt/d/aws-learning-pathnex/javed-ec2-key.pem ~/.ssh/
+
