@@ -1,0 +1,24 @@
+Today I start my day with learning AWS class.
+It was a nice and energetic session by Neeraj Bhai.
+
+Earlier I tried many times to learn AWS but their was a fear i can do something wrong so not able to continue. I check previous videos by Neeraj bhai i got motivation and class is in Hinglish so that make more comfortable.
+
+Now I can create EC2 instances and easily explore AWS services with fear of charge becuase now I know how to stop and when i have to pay for using aws services and which services i have to use as a devops.
+
+Today we learn we learn these topics:
+1. EC2 (Elastic Compute Cloud)
+2. IAM (Identity and Access Management)
+3. VPC (Virtual Private Cloud)
+4. S3 (Simple Storage Service)
+5. Session Manager
+6. Route 53
+7. CloudTrail
+8. CloudWatch
+9. EKS (Elastic Kubernetes Service)
+
+
+Again it was a nice session. 
+
+Thank you Pathnex Team!!
+
+Have a nice day!
