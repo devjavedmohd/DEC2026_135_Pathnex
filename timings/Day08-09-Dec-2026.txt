@@ -1,0 +1,26 @@
+Good Morning,
+
+Today again I start my day with Pathnex morning class for DevOps. And Today we continue learn about AWS and topics was covered by Neeraj bhai but I miss first 10 minutes becuase my son got late for school so i've to drop him to school. In today session we covered secuirty related topics which was very important to learn.
+
+Today's Session covered important topics:
+10. Auto scalling
+11. Lambda - serverless compute service
+12. AWS Shield - DDoS protection for AWS Service where it protech unwanted traffic in bulk
+13. AWS WAF (Web application firewall)
+14. Amazon GuarDuty
+15. Amazon Inspector
+16. AWS Key Management Service (KMS)
+17. AWS System Manager (SSM)
+18. Amazon RDS (Relational Database Service)
+19. Amazon aurora
+20. Amazon DynamoDB
+21. Amazon Redshift
+22. AWS DMS (Database Migration Service)
+23. AWS Batch
+24. AWS Glue - (warehouse)
+
+In afternoon I did revision and prepare myself for evening class as it will be my first class. And I will continue attend this class as well.
+
+Thank you Pathnex Team!! A nice learning day.
+
+
