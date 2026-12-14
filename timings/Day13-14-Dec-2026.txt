@@ -1,0 +1,4 @@
+Today it was second class of kubernetes.
+Lots of learning and clear many questions about it.
+
+Now I understand how actually control plan works when we write code and understand the diagram which was explained in theory it clear questions about how the pods, container and nodes works.
