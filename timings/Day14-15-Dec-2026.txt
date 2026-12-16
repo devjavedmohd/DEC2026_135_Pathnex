@@ -1,0 +1,5 @@
+I created instances using terraform, first i face some issue then i resolve with help of ChatGPT. I added IAM, SecurityGroup, Subnet, Tier and after that it got created.
+
+And after that clear my IP ranges and networking concepts so i got cleared that also. In that I learned how ips assign for example 172.16.0.0/12 in this how many lock or free ips etc. 
+
+
