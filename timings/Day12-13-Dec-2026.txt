@@ -1,0 +1,2 @@
+Today (13-December) learn about Kubernetes. Earlier I thought Kubernetes is very tough to learn but Neeraj bhai explain it very well.
+I try to get and understand it but only understand around 30% as i learn it first time. but session was fruitful.
