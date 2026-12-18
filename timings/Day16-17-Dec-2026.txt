@@ -1,0 +1,7 @@
+
+Yesterday we learn about HelmChart.
+It's first time I hear name HelmChart. Now a little progress is coming after kubernetes. But Kubernetes need a lot of practice because some concept which we learned during the class i forgot.
+Main problem is commands which forgot easily and i got remember linux commands. 
+
+
+
