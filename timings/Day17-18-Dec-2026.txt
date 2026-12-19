@@ -1,0 +1,6 @@
+
+
+
+
+Today we learn about Kubernetes and Argo CD.
+It's first time I hear name Argo CD.
